@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\views\\services\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\views\\services\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\controllers\\prices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\controllers\\prices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|c:\\users\\kamran\\desktop\\mvc\\mvc_business\\mvc_business\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5434519-30A7-4886-93CD-19B5B945B323}|MVC_Business\\MVC_Business.csproj|solutionrelative:mvc_business\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 196,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Views\\Services\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Business\\Views\\Services\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Views\\Services\\Index.cshtml",
+              "RelativeToolTip": "MVC_Business\\Views\\Services\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T23:02:35.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Views\\Pricing\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Business\\Views\\Pricing\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Views\\Pricing\\Index.cshtml",
+              "RelativeToolTip": "MVC_Business\\Views\\Pricing\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T23:02:23.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Business\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVC_Business\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAKIDAAAAAAAAAAAgwLEDAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T23:02:12.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Prices.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Controllers\\Prices.cs",
+              "RelativeDocumentMoniker": "MVC_Business\\Controllers\\Prices.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Controllers\\Prices.cs",
+              "RelativeToolTip": "MVC_Business\\Controllers\\Prices.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T23:00:43.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "MVC_Business\\Controllers\\ServicesController.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Controllers\\ServicesController.cs",
+              "RelativeToolTip": "MVC_Business\\Controllers\\ServicesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T23:00:19.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_Business\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_Business\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T22:59:49.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_Business\\Program.cs",
+              "ToolTip": "C:\\Users\\Kamran\\Desktop\\MVC\\MVC_Business\\MVC_Business\\Program.cs",
+              "RelativeToolTip": "MVC_Business\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T22:54:56.305Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
